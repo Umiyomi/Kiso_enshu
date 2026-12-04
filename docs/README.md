@@ -54,7 +54,7 @@ Part 1〜3 は Colab のコードセル、Part 4〜5 は Colab のターミナ�
 ### 結果の記録
 
 - **[`part_5.md`](./part_5.md)**: 結果の記録  
-  基準の値とデータのパスを `src/config.json` にまとめ、スクリプトを設定ファイルから動かします。すべての結果を `outputs/runs.csv` に 1 行ずつ記録し、出力の数を `find` と `wc -l` で点検します。最後に、データの仕様（`docs/specification.md`）と、次に調べること（`docs/issues.md`）を文章として書きます。
+  基準の値とデータのパスを `src/config.json` にまとめ、解析を関数にして `analyses/run.py` から 1 回の実行で回します。すべての結果を `outputs/runs.csv` に記録し、出力の数を `find` と `wc -l` で点検します。最後に、データの仕様（`docs/specification.md`）と、次に調べること（`docs/issues.md`）を文章として書きます。
 
 ## 関連
 
